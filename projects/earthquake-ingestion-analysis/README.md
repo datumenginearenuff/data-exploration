@@ -1,6 +1,6 @@
 
 # HomeGrown project #1
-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
+
 ## Learn Basic Skills w/o AI [PLEDGE]
   - No AI code generation
   - Google searches *-ai* always
